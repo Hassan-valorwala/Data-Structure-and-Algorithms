@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Hassan-valorwala/Data-Structure-and-Algorithms/tree/master/0001-two-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Hassan-valorwala/Data-Structure-and-Algorithms/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
 |  |
@@ -40,4 +41,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Hassan-valorwala/Data-Structure-and-Algorithms/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Hassan-valorwala/Data-Structure-and-Algorithms/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
